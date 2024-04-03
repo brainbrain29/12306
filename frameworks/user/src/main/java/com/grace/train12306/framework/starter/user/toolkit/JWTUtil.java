@@ -24,11 +24,11 @@ import static com.grace.train12306.framework.starter.bases.constant.UserConstant
 public final class JWTUtil {
 
     static {
-        SECRET = System.getenv("JWT_KEY");
+        SECRET = System.getenv("JWT_SECRET");
     }
 
     private static final long EXPIRATION = 86400L; // 24h有效期
-    public static final String ISS = "index12306";
+    public static final String ISS = "train12306";
     public static final String SECRET;
 
     /**
